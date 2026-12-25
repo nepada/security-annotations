@@ -61,6 +61,16 @@
         "platform-check": false,
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": false
+        },
+        "policy": {
+            "advisories": {
+                "ignore-id": {
+                    "PKSA-pjvd-fdby-4byp": {
+                        "reason": "nette/http has no fixed release for PHP < 8.3, CI keeps testing the package on PHP 8.1 and 8.2",
+                        "on-audit": false
+                    }
+                }
+            }
         }
     },
     "extra": {
