@@ -53,7 +53,7 @@ class SecurityAnnotationsExtension extends Nette\DI\CompilerExtension
             ->setType(RequirementsChecker::class);
 
         $validators = $this->config->validators;
-        if ($this->config->enableDefaultValidators) {
+        if ($this->config->enableDefaultValidators === true) {
             $validators = array_merge(self::DEFAULT_VALIDATORS, $validators);
         }
 
